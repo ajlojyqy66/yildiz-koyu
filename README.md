@@ -1,8 +1,8 @@
-# Yıldız Koyu
+# Robin’in Kokan Çorapları
 
 [Tarayıcıda oyna](https://ajlojyqy66.github.io/yildiz-koyu/)
 
-Adada yürüyerek veya koşarak 12 yıldızı topla. Telefonda ekran kontrollerini kullanabilirsin.
+Robin’in 12 kokan çorabını topla. Haritadaki mor noktalar çorapları, mavi kareler mutfakları gösteriyor. Üç mutfağın her birinde üç tabak yıka. Her mutfak için oyun içinde bir paket sigara kazanırsın. Telefonda ekran kontrollerini kullanabilirsin.
 
 | Tuş | Hareket |
 |---|---|
@@ -11,6 +11,7 @@ Adada yürüyerek veya koşarak 12 yıldızı topla. Telefonda ekran kontrolleri
 | Boşluk | Zıpla |
 | Fareyle sürükle | Kamerayı döndür |
 | C | Karaktere bak |
+| E | Mutfağa yaklaş ve basılı tutarak yıka |
 | Esc | Duraklat |
 
 Oyun tek dosyada çalışır. Çevrimdışı oynamak için index.html dosyasını indirip WebGL 2 destekleyen bir tarayıcıda aç.
