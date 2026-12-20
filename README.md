@@ -9,12 +9,18 @@ Robin’in 12 kokan çorabını topla. Haritadaki mor noktalar çorapları, mavi
 | WASD veya yön tuşları | Yürü |
 | Shift | Koş |
 | Boşluk | Zıpla |
-| Fareyle sürükle | Kamerayı döndür |
+| Fareyi hareket ettir | Kamerayı döndür |
 | C | Karaktere bak |
-| E | Mutfağa yaklaş ve yıkama ekranını aç |
+| E | Yakındaki poniyi sev veya mutfakta bulaşık yıka |
 | Esc | Duraklat |
 
-Oyun tek dosyada çalışır. Çevrimdışı oynamak için index.html dosyasını indirip WebGL 2 destekleyen bir tarayıcıda aç.
+Haritadaki pembe noktalar Tarçın, Karamel ve Bulut. Bir poninin yanına gidip E tuşuna veya dokunmatik ekrandaki Sev düğmesine basabilirsin.
+
+## Ortak skor tablosu
+
+Kupa düğmesi en hızlı 10 oyuncuyu gösterir. Sayaç ilk hareketle başlar, molalarda ve bulaşık yıkarken devam eder. 12 çorabı toplayıp 3 mutfaktaki tüm tabakları temizleyince takma adını yazarak süreni paylaşabilirsin. Aynı tarayıcı için en iyi süre tutulur. Poni sevmek isteğe bağlıdır.
+
+Oyun tek dosyada çalışır. Ortak sıralama için çevrimiçi sürümü kullan. Çevrimdışı oynamak için index.html dosyasını indirip WebGL 2 destekleyen bir tarayıcıda aç.
 
 ## Katkılar
 
