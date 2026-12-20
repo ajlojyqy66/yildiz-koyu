@@ -2,7 +2,7 @@
 
 [Tarayıcıda oyna](https://ajlojyqy66.github.io/yildiz-koyu/)
 
-Robin’in 12 kokan çorabını topla. Haritadaki mor noktalar çorapları, mavi kareler mutfakları gösteriyor. Üç mutfağın her birinde üç tabak yıka. Her mutfak için oyun içinde bir paket sigara kazanırsın. Telefonda ekran kontrollerini kullanabilirsin.
+Robin’in 12 kokan çorabını topla. Haritadaki mor noktalar çorapları, mavi kareler mutfakları gösteriyor. Üç mutfağın her birinde üç tabak yıka. Süngeri fareyle veya parmağınla lekelerin üzerinde sürükle. Her mutfak için oyun içinde bir paket sigara kazanırsın. Telefonda ekran kontrollerini kullanabilirsin.
 
 | Tuş | Hareket |
 |---|---|
@@ -11,7 +11,7 @@ Robin’in 12 kokan çorabını topla. Haritadaki mor noktalar çorapları, mavi
 | Boşluk | Zıpla |
 | Fareyle sürükle | Kamerayı döndür |
 | C | Karaktere bak |
-| E | Mutfağa yaklaş ve basılı tutarak yıka |
+| E | Mutfağa yaklaş ve yıkama ekranını aç |
 | Esc | Duraklat |
 
 Oyun tek dosyada çalışır. Çevrimdışı oynamak için index.html dosyasını indirip WebGL 2 destekleyen bir tarayıcıda aç.
